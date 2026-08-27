@@ -4,6 +4,6 @@ Projeto de previsão de preço das pizzas se utilizando de aprendizado de maquin
 liguagem Python a aplicação para prever o preço da pizza.
 
 Foi utilizado para gestão de dependência o Poetry.
-As bibliotecas utilizadas foram: Pansas, Scikit-lib, matplotlab e streamlit
+As bibliotecas utilizadas foram: Pansas, Scikit-lib, matplotlab e streamlit.
 
 
