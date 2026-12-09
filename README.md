@@ -10,6 +10,8 @@ Aplicação web interativa desenvolvida em **Python** que utiliza um modelo de *
 
 👉 **[Acesse a aplicação online no Streamlit](https://modelo-de-previsao-de-preco-cypmvipscgqz5zxf7ebqmx.streamlit.app/)**
 
+![Preview da Aplicação](preview.png)
+
 ---
 
 ## 📋 Sobre o Projeto
@@ -41,5 +43,6 @@ Modelo-de-previsao-de-preco/
 ├── pizzas.csv           # Conjunto de dados (diâmetro x preço)
 ├── requirements.txt     # Dependências para execução e deploy
 ├── pyproject.toml       # Metadados e configuração do projeto
+├── preview.png          # Captura de tela da aplicação
 ├── README.md            # Documentação geral do projeto
 └── README_EXECUCAO.md   # Guia passo a passo de instalação e execução
